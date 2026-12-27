@@ -1,5 +1,5 @@
 # Abdu Jason Okhizuagbe
 
-AI Evaluation and QA reviewer with an MSc in Artificial Intelligence, focused on evaluating large language models, multimodal systems, and data quality. Based in Jos, Nigeria, I assess accuracy, reasoning, safety, and reliability, turning careful review into clearer, more trustworthy AI products for real-world users and teams worldwide every day.
+Micro1 AI Evaluation and QA reviewer with a BSc in Computer Science, a Diploma in Advanced AI Training, and an MBBS in progress. I evaluate large language and multimodal models for accuracy, reasoning, safety, data quality, and reliability, bringing technical and medical perspectives to trustworthy AI for users and teams.
 
 **Portfolio:** https://fox-dc2drp.my.canva.site/
