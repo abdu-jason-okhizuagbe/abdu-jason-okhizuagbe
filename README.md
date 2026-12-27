@@ -1,5 +1,37 @@
-# Abdu Jason Okhizuagbe
+# Hi, I'm Jason Okhizuagbe Abdu
 
-Micro1 AI Evaluation and QA reviewer with a BSc in Computer Science, a Diploma in Advanced AI Training, and an MBBS in progress. I evaluate large language and multimodal models for accuracy, reasoning, safety, data quality, and reliability, bringing technical and medical perspectives to trustworthy AI for users and teams.
+**AI Evaluation & QA Reviewer**
 
-**Portfolio:** https://fox-dc2drp.my.canva.site/
+I evaluate large language models and multimodal AI systems for accuracy, reasoning, safety, data quality, and reliability.
+
+## Education
+
+- BSc Computer Science
+- Diploma in Advanced AI Training
+- MBBS in progress
+
+## Expertise
+
+- LLM evaluation and quality assurance
+- Multimodal AI evaluation
+- Rubric design, auditing, and calibration
+- Domain-focused and biomedical AI evaluation
+- Error analysis and anonymized evaluation examples
+
+## Platforms & Availability
+
+- Platforms: Turing, iMerit, TELUS, and Appen
+- Micro1: 19
+- Remote availability: 30–40 hours/week
+
+## Featured Sample Work
+
+- [LLM Rubric Audit Framework](https://github.com/abdu-jason-okhizuagbe/llm-rubric-audit-framework)
+- [Multimodal QA Examples](https://github.com/abdu-jason-okhizuagbe/multimodal-qa-examples)
+- [Biomedical AI Evaluation Notes](https://github.com/abdu-jason-okhizuagbe/biomedical-ai-eval-notes)
+
+## Connect
+
+- **Portfolio:** https://fox-dc2drp.my.canva.site/
+- **LinkedIn:** https://www.linkedin.com/in/abdu-jason-603b6744a
+- **Email:** lingard820
