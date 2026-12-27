@@ -34,4 +34,4 @@ I evaluate large language models and multimodal AI systems for accuracy, reasoni
 
 - **Portfolio:** https://fox-dc2drp.my.canva.site/
 - **LinkedIn:** https://www.linkedin.com/in/abdu-jason-603b6744a
-- **Email:** lingard820
+- **Email:** lingard820@gmail.com
