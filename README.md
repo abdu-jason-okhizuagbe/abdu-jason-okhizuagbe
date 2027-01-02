@@ -17,12 +17,13 @@ I evaluate large language models and multimodal AI systems for accuracy, reasoni
 - Rubric design, auditing, and calibration
 - Domain-focused and biomedical AI evaluation
 - Error analysis and anonymized evaluation examples
+- Graphic design, photography and social media design (Canva, Photoshop, Illustrator)
 
 ## Platforms & Availability
 
 - Platforms: Turing, iMerit, TELUS, and Appen
-- Micro1: 19
-- Remote availability: 30–40 hours/week
+- micro1 Certified — 25 vetted skills
+- Remote availability: 30-40+ hours/week
 
 ## Featured Sample Work
 
@@ -33,5 +34,5 @@ I evaluate large language models and multimodal AI systems for accuracy, reasoni
 ## Connect
 
 - **Portfolio:** https://fox-dc2drp.my.canva.site/
-- **LinkedIn:** https://www.linkedin.com/in/abdu-jason-603b6744a
+- **LinkedIn:** https://www.linkedin.com/in/jason-okhizuagbe-abdu
 - **Email:** lingard820@gmail.com
